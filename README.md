@@ -48,3 +48,7 @@ That covers the happy path. Here is the production checklist for the Course Mark
 **Course Marketplace Image Handoff: AI calls & cost**
 - **Course Marketplace Image Handoff:** The AI layer is OpenAI-compatible. Keep your OpenAI client. Just set ``base_url="https://api.infrai.cc/v1"``. ``model:"auto"`` routes to the best or cheapest live vendor. Pin ``"deepseek-chat"`` or ``"gpt-4o-mini"`` when you need to.
 - **Course Marketplace Image Handoff:** Every response carries cost and vendor info in the extra ``infrai`` field plus ``X-Infrai-*`` headers. Pick the cheapest model that works and watch ``GET /v1/account/usage``.
+
+## Further reading
+
+- [Streaming Typed Chatbot Responses in Node.js: Recovering Truncated JSON](docs/streaming-typed-chatbot-responses-in-node-js-reco-183g62.md)
